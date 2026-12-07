@@ -44,6 +44,7 @@ h3 { font-size: 17px; font-weight: 500; margin: 0 0 6px; }
 table { width: 100%; border-collapse: collapse; }
 caption { text-align: left; color: var(--muted); padding-bottom: 10px; }
 th, td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); }
+th + th, td + td { padding-left: 12px; }
 a { color: var(--accent); }
 footer { border-top: 1px solid var(--line); padding: 24px; color: var(--muted); text-align: center; }
 @media (min-width: 620px) {

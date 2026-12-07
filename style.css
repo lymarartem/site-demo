@@ -46,6 +46,18 @@ caption { text-align: left; color: var(--muted); padding-bottom: 10px; }
 th, td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); }
 th + th, td + td { padding-left: 12px; }
 a { color: var(--accent); }
+label { display: block; margin: 14px 0 4px; }
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+button.button { display: block; border: 0; font: inherit; cursor: pointer; }
+footer p { margin: 4px 0; }
 footer { border-top: 1px solid var(--line); padding: 24px; color: var(--muted); text-align: center; }
 @media (min-width: 620px) {
   .cards { grid-template-columns: repeat(3, 1fr); }

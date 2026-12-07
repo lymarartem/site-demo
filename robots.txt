@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lymarartem.github.io/site-demo/sitemap.xml

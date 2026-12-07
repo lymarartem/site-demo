@@ -16,12 +16,35 @@
 <body>
 <header class="top">
   <a class="brand" href="index.html">Bølge Frisør</a>
-  <nav>
+  <button class="menu-button" type="button" aria-label="Meny" aria-expanded="false" aria-controls="meny"><span></span></button>
+  <nav id="meny">
     <a href="index.html#tjenester">Tjenester</a>
     <a href="priser.html" aria-current="page">Priser</a>
     <a href="om-oss.html">Om oss</a>
     <a href="kontakt.html">Kontakt</a>
   </nav>
+  <script>
+  (function () {
+    var header = document.currentScript.parentNode;
+    var button = header.querySelector('.menu-button');
+    function setOpen(open) {
+      header.classList.toggle('open', open);
+      button.setAttribute('aria-expanded', open);
+    }
+    header.classList.add('js');
+    button.addEventListener('click', function () {
+      setOpen(!header.classList.contains('open'));
+    });
+    header.querySelector('nav').addEventListener('click', function (event) {
+      if (event.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !header.classList.contains('open')) return;
+      if (header.contains(document.activeElement)) button.focus();
+      setOpen(false);
+    });
+  })();
+  </script>
 </header>
 
 <main>

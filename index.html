@@ -3,103 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bølge Frisør — frisør i Oslo sentrum</title>
-<meta name="description" content="Frisørsalong i Oslo sentrum. Klipp, farge og styling. Bestill time på telefon.">
-<meta property="og:title" content="Bølge Frisør — frisør i Oslo sentrum">
-<meta property="og:description" content="Frisørsalong i Oslo sentrum. Klipp, farge og styling. Bestill time på telefon.">
+<title>Kaffe Nord — meny / menu, kaffebar i Oslo</title>
+<meta name="description" content="Meny for Kaffe Nord, liten kaffebar i Oslo: kaffe, te, croissant, kanelbolle og bananbrød. Menu in English: coffee, tea and pastries to go.">
+<meta property="og:title" content="Kaffe Nord — meny / menu">
+<meta property="og:description" content="Meny for Kaffe Nord, liten kaffebar i Oslo: kaffe, te og bakverk. Menu in English: coffee, tea and pastries.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://lymarartem.github.io/site-demo/">
-<meta property="og:site_name" content="Bølge Frisør">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fbfaf8'/%3E%3Ctext x='16' y='25' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%232f6f62'%3EB%3C/text%3E%3C/svg%3E">
+<meta property="og:site_name" content="Kaffe Nord">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191513'/%3E%3Ctext x='16' y='25' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23c8895a'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HairSalon",
-  "name": "Bølge Frisør",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Karl Johans gate 1",
-    "postalCode": "0154",
-    "addressLocality": "Oslo"
-  },
-  "telephone": "21 00 00 00",
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "10:00",
-      "closes": "19:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "10:00",
-      "closes": "16:00"
-    }
-  ]
-}
-</script>
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="index.html">Bølge Frisør</a>
-  <button class="menu-button" type="button" aria-label="Meny" aria-expanded="false" aria-controls="meny"><span></span></button>
-  <nav id="meny">
-    <a href="#tjenester">Tjenester</a>
-    <a href="priser.html">Priser</a>
-    <a href="om-oss.html">Om oss</a>
-    <a href="kontakt.html">Kontakt</a>
-  </nav>
-  <script>
-  (function () {
-    var header = document.currentScript.parentNode;
-    var button = header.querySelector('.menu-button');
-    function setOpen(open) {
-      header.classList.toggle('open', open);
-      button.setAttribute('aria-expanded', open);
-    }
-    header.classList.add('js');
-    button.addEventListener('click', function () {
-      setOpen(!header.classList.contains('open'));
-    });
-    header.querySelector('nav').addEventListener('click', function (event) {
-      if (event.target.closest('a')) setOpen(false);
-    });
-    document.addEventListener('keydown', function (event) {
-      if (event.key !== 'Escape' || !header.classList.contains('open')) return;
-      if (header.contains(document.activeElement)) button.focus();
-      setOpen(false);
-    });
-  })();
-  </script>
+  <span class="brand">Kaffe Nord</span>
+  <span class="tagline">Oslo</span>
 </header>
 
 <main>
   <section class="hero">
-    <h1>Frisør i Oslo sentrum</h1>
-    <p>Klipp, farge og styling. Vi tar imot både med og uten timeavtale.</p>
-    <a class="button" href="tel:+4721000000">Bestill time</a>
+    <h1>Meny <span class="alt">/ Menu</span></h1>
+    <p lang="nb">Liten kaffebar i Oslo. Kaffe å ta med og nystekt bakst.</p>
+    <p lang="en" class="alt">A small coffee bar in Oslo. Coffee to go and fresh pastries.</p>
   </section>
 
-  <section id="tjenester">
-    <h2>Tjenester</h2>
-    <ul class="cards">
-      <li><h3>Klipp</h3><p>Dame, herre og barn. Vask og føning inkludert.</p></li>
-      <li><h3>Farge</h3><p>Helfarge, striper og balayage.</p></li>
-      <li><h3>Styling</h3><p>Oppsett til fest, bryllup og fotografering.</p></li>
+  <section aria-labelledby="drikke">
+    <h2 id="drikke">Drikke <span class="alt">/ Drinks</span></h2>
+    <ul class="menu">
+      <li><span class="item"><span lang="nb">Espresso</span></span><span class="price">[ЦЕНА]</span></li>
+      <li><span class="item"><span lang="nb">Cappuccino</span></span><span class="price">[ЦЕНА]</span></li>
+      <li><span class="item"><span lang="nb">Latte</span></span><span class="price">[ЦЕНА]</span></li>
+      <li><span class="item"><span lang="en">Flat white</span></span><span class="price">[ЦЕНА]</span></li>
+      <li><span class="item"><span lang="nb">Te</span> <span class="alt">/ <span lang="en">Tea</span></span></span><span class="price">[ЦЕНА]</span></li>
     </ul>
   </section>
 
-  <section id="kontakt">
-    <h2>Kontakt</h2>
-    <p><a href="kontakt.html">Se adresse, åpningstider og kontaktskjema</a></p>
+  <section aria-labelledby="bakst">
+    <h2 id="bakst">Bakst <span class="alt">/ Pastries</span></h2>
+    <ul class="menu">
+      <li><span class="item"><span lang="fr">Croissant</span></span><span class="price">[ЦЕНА]</span></li>
+      <li><span class="item"><span lang="nb">Kanelbolle</span> <span class="alt">/ <span lang="en">Cinnamon bun</span></span></span><span class="price">[ЦЕНА]</span></li>
+      <li><span class="item"><span lang="nb">Bananbrød</span> <span class="alt">/ <span lang="en">Banana bread</span></span></span><span class="price">[ЦЕНА]</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="finn">
+    <h2 id="finn">Finn oss <span class="alt">/ Find us</span></h2>
+    <p>[АДРЕС], Oslo</p>
+    <p>Åpningstider <span class="alt">/ Opening hours</span>: [ЧАСЫ]</p>
+    <p>Instagram: <a href="https://www.instagram.com/kaffenord/">@kaffenord</a></p>
   </section>
 </main>
 
 <footer>
-  <p>Bølge Frisør · Org.nr 000 000 000</p>
-  <p>Karl Johans gate 1, 0154 Oslo · <a href="tel:+4721000000">21 00 00 00</a></p>
+  <p>Kaffe Nord · Oslo</p>
 </footer>
 </body>
 </html>

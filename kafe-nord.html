@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kafé Nord — kaffebar i Oslo</title>
+<meta name="description" content="Kafé Nord i Oslo: kaffe, bakst og lette retter. Se menyen med priser i kroner, åpningstider og bestill bord.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fbfaf8'/%3E%3Ctext x='16' y='25' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%232f6f62'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="kafe-nord.html">Kafé Nord</a>
+  <nav id="meny">
+    <a href="#meny-priser">Meny</a>
+    <a href="#apningstider">Åpningstider</a>
+    <a href="#bord">Bestill bord</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Kafé Nord — kaffe og ro i Oslo</h1>
+    <p>Nytraktet kaffe, ferske rundstykker og lette retter. Book bord på forhånd, så har vi plassen klar til deg.</p>
+    <a class="button" href="#bord">Bestill bord</a>
+  </section>
+
+  <section id="meny-priser">
+    <h2>Meny</h2>
+    <table>
+      <caption>Priser i norske kroner (kr)</caption>
+      <thead>
+        <tr><th>Rett</th><th>Pris</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Filterkaffe</td><td>45 kr</td></tr>
+        <tr><td>Cappuccino</td><td>58 kr</td></tr>
+        <tr><td>Kanelbolle</td><td>42 kr</td></tr>
+        <tr><td>Rundstykke med ost og skinke</td><td>79 kr</td></tr>
+        <tr><td>Dagens suppe med brød</td><td>125 kr</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="apningstider">
+    <h2>Åpningstider</h2>
+    <p>Mandag–fredag 08–18<br>
+    Lørdag–søndag 10–16</p>
+    <p>Telefon: [ТЕЛЕФОН]<br>
+    E-post: [ПОЧТА]</p>
+  </section>
+
+  <section id="bord">
+    <h2>Bestill bord</h2>
+    <p>Fyll ut skjemaet, så åpnes e-postprogrammet ditt med en ferdig melding. Bordet er ikke bekreftet før du har fått svar fra oss.</p>
+    <form action="mailto:[ПОЧТА]" method="post" enctype="text/plain">
+      <label for="navn">Navn</label>
+      <input id="navn" name="Navn" type="text" autocomplete="name" required>
+
+      <label for="telefon">Telefon</label>
+      <input id="telefon" name="Telefon" type="tel" autocomplete="tel" required>
+
+      <label for="dato">Dato</label>
+      <input id="dato" name="Dato" type="date" required>
+
+      <label for="tid">Klokkeslett</label>
+      <input id="tid" name="Klokkeslett" type="time" required>
+
+      <label for="antall">Antall gjester</label>
+      <input id="antall" name="Antall gjester" type="number" min="1" max="12" value="2" required>
+
+      <label for="melding">Melding</label>
+      <textarea id="melding" name="Melding" rows="4"></textarea>
+
+      <button class="button" type="submit">Send forespørsel</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Kafé Nord · Oslo</p>
+  <p>Telefon [ТЕЛЕФОН] · E-post [ПОЧТА]</p>
+</footer>
+</body>
+</html>

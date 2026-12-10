@@ -3,38 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bølge Frisør — frisør i Oslo sentrum</title>
-<meta name="description" content="Frisørsalong i Oslo sentrum. Klipp, farge og styling. Bestill time på telefon.">
-<meta property="og:title" content="Bølge Frisør — frisør i Oslo sentrum">
-<meta property="og:description" content="Frisørsalong i Oslo sentrum. Klipp, farge og styling. Bestill time på telefon.">
+<title>Kaffe Nord — meny | kaffebar i Oslo</title>
+<meta name="description" content="Meny og priser hos Kaffe Nord, en liten kaffebar i Oslo. Kaffe og bakverk, åpent hver dag. Kaffegata 7, 0150 Oslo.">
+<meta property="og:title" content="Kaffe Nord — meny | kaffebar i Oslo">
+<meta property="og:description" content="Meny og priser hos Kaffe Nord, en liten kaffebar i Oslo. Kaffe og bakverk, åpent hver dag.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lymarartem.github.io/site-demo/">
-<meta property="og:site_name" content="Bølge Frisør">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fbfaf8'/%3E%3Ctext x='16' y='25' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%232f6f62'%3EB%3C/text%3E%3C/svg%3E">
+<meta property="og:site_name" content="Kaffe Nord">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1713'/%3E%3Ctext x='16' y='25' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23c68450'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HairSalon",
-  "name": "Bølge Frisør",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Kaffe Nord",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Karl Johans gate 1",
-    "postalCode": "0154",
+    "streetAddress": "Kaffegata 7",
+    "postalCode": "0150",
     "addressLocality": "Oslo"
   },
-  "telephone": "21 00 00 00",
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "10:00",
-      "closes": "19:00"
+      "opens": "07:00",
+      "closes": "17:00"
     },
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "10:00",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "09:00",
       "closes": "16:00"
     }
   ]
@@ -43,63 +42,76 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="index.html">Bølge Frisør</a>
-  <button class="menu-button" type="button" aria-label="Meny" aria-expanded="false" aria-controls="meny"><span></span></button>
-  <nav id="meny">
-    <a href="#tjenester">Tjenester</a>
-    <a href="priser.html">Priser</a>
-    <a href="om-oss.html">Om oss</a>
-    <a href="kontakt.html">Kontakt</a>
-  </nav>
-  <script>
-  (function () {
-    var header = document.currentScript.parentNode;
-    var button = header.querySelector('.menu-button');
-    function setOpen(open) {
-      header.classList.toggle('open', open);
-      button.setAttribute('aria-expanded', open);
-    }
-    header.classList.add('js');
-    button.addEventListener('click', function () {
-      setOpen(!header.classList.contains('open'));
-    });
-    header.querySelector('nav').addEventListener('click', function (event) {
-      if (event.target.closest('a')) setOpen(false);
-    });
-    document.addEventListener('keydown', function (event) {
-      if (event.key !== 'Escape' || !header.classList.contains('open')) return;
-      if (header.contains(document.activeElement)) button.focus();
-      setOpen(false);
-    });
-  })();
-  </script>
+  <a class="brand" href="index.html">Kaffe Nord</a>
+  <div class="lang-switch" role="group" aria-label="Språk / Language">
+    <button type="button" data-lang="nb" aria-pressed="true">NO</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
 </header>
 
 <main>
   <section class="hero">
-    <h1>Frisør i Oslo sentrum</h1>
-    <p>Klipp, farge og styling. Vi tar imot både med og uten timeavtale.</p>
-    <a class="button" href="tel:+4721000000">Bestill time</a>
+    <h1>
+      <span lang="nb">Meny</span>
+      <span lang="en">Menu</span>
+    </h1>
+    <p>
+      <span lang="nb">Liten kaffebar i Oslo: kaffe å ta med og nybakt bakverk.</span>
+      <span lang="en">A small coffee bar in Oslo: coffee to go and fresh pastries.</span>
+    </p>
   </section>
 
-  <section id="tjenester">
-    <h2>Tjenester</h2>
-    <ul class="cards">
-      <li><h3>Klipp</h3><p>Dame, herre og barn. Vask og føning inkludert.</p></li>
-      <li><h3>Farge</h3><p>Helfarge, striper og balayage.</p></li>
-      <li><h3>Styling</h3><p>Oppsett til fest, bryllup og fotografering.</p></li>
+  <section id="drikke">
+    <h2><span lang="nb">Drikke</span><span lang="en">Drinks</span></h2>
+    <ul class="menu">
+      <li><span class="item">Espresso</span><span class="price">39 kr</span></li>
+      <li><span class="item">Cappuccino</span><span class="price">52 kr</span></li>
+      <li><span class="item">Latte</span><span class="price">55 kr</span></li>
+      <li><span class="item">Flat white</span><span class="price">54 kr</span></li>
+      <li><span class="item"><span lang="nb">Te</span><span lang="en">Tea</span></span><span class="price">35 kr</span></li>
     </ul>
   </section>
 
-  <section id="kontakt">
-    <h2>Kontakt</h2>
-    <p><a href="kontakt.html">Se adresse, åpningstider og kontaktskjema</a></p>
+  <section id="bakverk">
+    <h2><span lang="nb">Bakverk</span><span lang="en">Pastries</span></h2>
+    <ul class="menu">
+      <li><span class="item">Croissant</span><span class="price">38 kr</span></li>
+      <li><span class="item">Kanelbolle</span><span class="price">42 kr</span></li>
+      <li><span class="item">Bananbrød</span><span class="price">45 kr</span></li>
+    </ul>
+  </section>
+
+  <section id="besok">
+    <h2><span lang="nb">Besøk oss</span><span lang="en">Visit us</span></h2>
+    <p>Kaffegata 7, 0150 Oslo</p>
+    <table>
+      <caption><span lang="nb">Åpningstider</span><span lang="en">Opening hours</span></caption>
+      <tbody>
+        <tr><th scope="row"><span lang="nb">Mandag–fredag</span><span lang="en">Monday–Friday</span></th><td>07:00–17:00</td></tr>
+        <tr><th scope="row"><span lang="nb">Lørdag–søndag</span><span lang="en">Saturday–Sunday</span></th><td>09:00–16:00</td></tr>
+      </tbody>
+    </table>
   </section>
 </main>
 
 <footer>
-  <p>Bølge Frisør · Org.nr 000 000 000</p>
-  <p>Karl Johans gate 1, 0154 Oslo · <a href="tel:+4721000000">21 00 00 00</a></p>
+  <p>Kaffe Nord · Kaffegata 7, 0150 Oslo</p>
 </footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.lang-switch button');
+  function setLang(lang) {
+    root.lang = lang;
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', buttons[i].dataset.lang === lang);
+    }
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () { setLang(this.dataset.lang); });
+  }
+})();
+</script>
 </body>
 </html>

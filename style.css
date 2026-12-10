@@ -60,3 +60,50 @@ footer { border-top: 1px solid var(--line); padding: 24px; color: var(--muted); 
 @media (min-width: 620px) {
   h1 { font-size: 42px; }
 }
+
+/* qr.html: bordkort A6 */
+.qr-page { display: flex; justify-content: center; padding: 16px; }
+.qr-card {
+  width: 100%;
+  max-width: 105mm;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.qr-name { margin: 0; font-size: 34px; color: var(--accent); }
+.qr-cta { margin: 0; font-size: 20px; }
+.qr-code {
+  width: 100%;
+  max-width: 64mm;
+  height: auto;
+  padding: 4mm;
+  background: #fff;
+  border-radius: 8px;
+}
+.qr-addr { margin: 0; color: var(--muted); }
+@media (min-width: 620px) {
+  .qr-card { width: 105mm; height: 148mm; justify-content: center; }
+}
+@page { size: A6; margin: 0; }
+@media print {
+  html, body { width: 105mm; height: 148mm; margin: 0; padding: 0; background: var(--bg); }
+  .qr-page { display: block; padding: 0; }
+  .qr-card {
+    width: 105mm;
+    height: 148mm;
+    max-width: none;
+    justify-content: center;
+    border: 0;
+    border-radius: 0;
+    break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
